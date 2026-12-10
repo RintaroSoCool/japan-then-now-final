@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Website feedback · Japan, Then & Now</title><link rel="stylesheet" href="styles.css"></head>
+<body class="tool-page">
+  <header class="masthead"><a class="brand" href="index.html#top"><svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="none" stroke="#315b4d" stroke-width="1.5"/><path d="M6 27c7-13 25-16 36-3M7 32c9-8 23 8 34-8" fill="none" stroke="#a3422e" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="25" r="3" fill="#c99a3b"/></svg><span>JAPAN <small>THEN &amp; NOW</small></span></a><a class="tool-back" href="index.html#project">Back to the project ↑</a></header>
+  <main class="tool-main"><p class="eyebrow">PROJECT TOOL</p><h1>Share a little feedback.</h1><p class="tool-intro">Your notes can help make the guide easier to follow. This form stays on this device; it does not send or save your answers online.</p>
+    <form id="feedback-form">
+      <fieldset><legend>How clear was the guide?</legend><label><input type="radio" name="clarity" value="Very clear"> Very clear</label><label><input type="radio" name="clarity" value="Mostly clear"> Mostly clear</label><label><input type="radio" name="clarity" value="A bit confusing"> A bit confusing</label></fieldset>
+      <label for="learned">What is one thing you learned or noticed?</label><textarea id="learned" rows="3" placeholder="Write a thought here…"></textarea>
+      <label for="improve">What could be clearer or more interesting?</label><textarea id="improve" rows="3" placeholder="Share one suggestion…"></textarea>
+      <div class="tool-actions"><button type="button" class="next" id="print-feedback">Print or save as PDF</button><button type="reset" class="tool-reset">Clear form</button></div>
+      <p id="feedback-status" class="tool-status" aria-live="polite"></p>
+    </form>
+  </main><script>
+    document.querySelector('#print-feedback').addEventListener('click',()=>{document.querySelector('#feedback-status').textContent='Use the print dialog to print or save your feedback as a PDF. Nothing is uploaded.';window.print()});
+    document.querySelector('#feedback-form').addEventListener('reset',()=>{document.querySelector('#feedback-status').textContent='The form is clear.'});
+  </script>
+</body></html>
